@@ -49,3 +49,28 @@ python3 agent.py --input-distance 400 --target-distance 550
 ```
 
 This will begin training from a local state file that is as close to 400 distance as possible and will consider the training completed at distance 550 - the network will be updated accordingly as it is trained on this specific set.
+
+## NEAT: [evolve.py](https://github.com/NES-NN/OpenAI-Testbed/blob/master/train/NEAT/evolve.py)
+
+The `evolve` trainer is our core training script which allows us to train a network to start to solve Super Mario Bros.  It will automatically train across all levels of the game and will save state as it goes (this state saving is useful for the `agent` trainer only currently).
+
+__Info__: The `agent` system will be embedded into `evolve` next to allow our system to automatically drop into a localised training loop on detection of a "stuckpoint".  The `agent` system is a manual PoC of this eventually automatic system.
+
+The key difference between this script and the `agent` script is that it will train until we reach the end of the game - it does not have a kill point as such.  It will however periodically checkpoint its progress to disk (by default every generation) so that it can be killed without losing any progress.
+
+```bash
+usage: evolve.py [-h] [--config-file CONFIG_FILE] [--session SESSION]
+                 [--num-cores NUM_CORES] [--display DISPLAY]
+
+Mario NEAT Trainer
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --config-file CONFIG_FILE
+                        The path to the NEAT parameter config file to use
+  --session SESSION     Where to put states and checkpoints
+  --num-cores NUM_CORES
+                        The number of cores on your computer for parallel
+                        execution
+  --display DISPLAY     The display to bind to to allow FCEUX to launch
+```
