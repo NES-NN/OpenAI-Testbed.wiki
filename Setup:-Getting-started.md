@@ -1,6 +1,6 @@
 ## Getting started
 
-The testbed environment that the experiments are run within consist of several different technologies that work together to deliver a (hopefully) simple to use system to train with.
+The testbed environment that the experiments are run within consist of several different technologies that work together to deliver a (_hopefully_) simple to use system to train with.
 
 ### How to run and manage the Docker container?
 
@@ -14,7 +14,9 @@ Assuming your `docker` agent is running and available for your user to execute c
 make
 ```
 
-By default this command will run the __first__ build target in the `Makefile` which is `up-nix` - this will trigger the building of the container after which the container will launch with the name `openai_smb`.  It is important to note that the first time you build this container it could take several minutes to download and install the required dependencies within the container - however once this is done it is very fast to launch and re-launch.
+By default this command will run the __first__ build target in the `Makefile` which is `up-nix` - this will trigger the building of the container after which the container will launch with the name `openai_smb`.
+
+It is important to note that the first time you build this container it could take several minutes to download and install the required dependencies within the container - however once this is done it is very fast to launch and re-launch.
 
 To reset the container you simply need to run this command again:
 
@@ -22,7 +24,7 @@ To reset the container you simply need to run this command again:
 make
 ```
 
-Under the hood this runs a secondary command as a dependency `make down` so that it always terminates the currently running container before re-launching.
+Under the hood this runs a secondary target as a dependency `down` so that it always terminates the currently running container prior to re-launching.
 
 Logically then to `stop` the container without re-launching you need to run this command:
 
@@ -39,17 +41,17 @@ docker rmi openai/smb:latest
 make
 ```
 
-This stops the currently running container, removes the `Makefile` build reference, removes the images from your Docker repository and then rebuilds the entire image from scratch.
+This will stop the currently running container, removes the `Makefile` build reference, remove the image from your local Docker images repository and then rebuilds the entire image from scratch.
 
 ### What has been installed into the container?
 
-Once the Docker container is up and running it is important to understand what is actually available within the container.  For a full list of references you can view the `Dockerfile` directly at `./container/Dockerfile` but to quickly sum things up the following is available.
+Once the Docker container is up and running it is important to understand what is actually available within the container.  For a full list of references you can view the `Dockerfile` directly at `./container/Dockerfile` but to quickly sum things up the following is available:
 
 #### Servers
 
-1. VNC server: You can use a VNC client to have a visual representation of your environment as it trains
+1. __VNC server:__ You can use a VNC client to have a visual representation of your environment as it trains
   - Available at `localhost:5900` with the password `password` and no username; you will need to download a suitable VNC client for your host environment
-2. Wooey server: You can access _some_ of the training scripts directly via a Web UI named Wooey which can kick off and manage your training for you
+2. __Wooey server:__ You can access _some_ of the training scripts directly via a Web UI named Wooey which can kick off and manage your training for you
   - __Disclaimer__: For performant training we use the scripts directly via CLI but this is a good system for testing things out quickly
   - Available at `localhost:8000` within your local browser
 
@@ -57,17 +59,19 @@ Once the Docker container is up and running it is important to understand what i
 
 To allow the running of the training scripts we have also installed:
 
-1. OpenAI Gym v0.10.5
-2. SuperMarioBros Gym v0.0.7 (Forked from the source)
-3. testbed v0.1.0 (Local helper library)
+1. __OpenAI Gym__: v0.10.5
+2. __SuperMarioBros Gym__: v0.0.7 (Forked from the source)
+3. __Testbed__ v0.1.0 (Local helper library)
 
 These Python3 libraries form the basis of the required dependencies and code needed to run the training scripts.  The first two being the most crucial in actually providing the interface between Python and SuperMarioBros so that training can occur!
 
-Something to be mindful of is that the SuperMarioBros Gym uses the FCEUX NES emulator under the hood - this is not the most reliable system and occasionally emulator processes can become detached from the core process.  When this happens the container will use excessive amounts of CPU as these orphaned processes continue to run along with the new required processes.  In this case you will need to reset your environment using the above `make` command.
+Something to keep in mind is that the SuperMarioBros Gym uses the FCEUX NES emulator under the hood - this is not the most reliable system and occasionally emulator processes _can_ become detached from the core process.
+
+When this happens the container will use excessive amounts of CPU as these orphaned processes continue to run along with the new required processes.  In this case you will need to reset your environment using the above `make` command.
 
 ### Where are these training scripts?
 
-When the Docker container is launched two local folders are shared with the container:
+When the container is launched two local folders are shared with the container:
 
 * `./train` is shared at `/opt/train`
 * `./util` is shared at `/opt/util`
