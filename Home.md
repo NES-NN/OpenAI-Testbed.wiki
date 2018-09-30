@@ -1,5 +1,3 @@
-Welcome to the OpenAI Testbed wiki!
-
 This wiki details how to launch and run NEAT (Naturally Evolving Augmented Topology) experiments against Super Mario Bros - as well as providing a base testing framework for developing and running your own experiments and training algorithms.
 
 While we have focused heavily on NEAT in our experimentation the setup is wholly based around OpenAI so it should be relatively easy to extend the system to use any form of network; provided it can leverage the OpenAI interface.
