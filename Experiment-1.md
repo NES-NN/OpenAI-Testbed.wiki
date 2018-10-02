@@ -86,4 +86,8 @@ By default all output is stored to the `session-path` variable which defaults to
 * `Best-X.pkl` - The best genome of each generation saved as an individual file; these can be used with the `PlayBest` utility program
 * `checkpoints/neat-checkpoint-x` - The checkpoint file; training is always resumed from the latest checkpoint available
 
+### Our results?
+
+TODO
+
 [setup-guide]: https://github.com/NES-NN/OpenAI-Testbed/wiki/Getting-started
