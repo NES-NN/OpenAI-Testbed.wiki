@@ -34,7 +34,7 @@ To take the baseline `eval_genome` script:
 
 ```python
 def eval_genome(genome, config):
-	# Create the network
+    # Create the network
     net = neat.nn.FeedForwardNetwork.create(genome, config)
 
     # Define a limit for how long Mario should wait for
@@ -44,7 +44,7 @@ def eval_genome(genome, config):
     # Loop over every level in the game
     for i in range(0, 32):
 
-    	# Reset the environment and get the first observable frame
+        # Reset the environment and get the first observable frame
         observation = ENV_ARR[i].reset()
         done = False
         stuck = 0
