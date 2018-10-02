@@ -2,6 +2,8 @@
 
 This is our baseline experiment training a NEAT network to play Super Mario Bros.  This script will train for 500 generations before exiting but you can quit and resume the training at anytime from the previously saved checkpoint (saves are taken after each generation completes).
 
+This experiment should yield how fast Mario can learn to play SuperMarioBros and can help find the "stuck points" in the levels which are the most difficult points in the level for the network to overcome.  These points form the basis of our focus for later experiments.
+
 __Note__: Depending on your available CPU power this experiment will take quite a long time to complete as each generation uses a population size of 150 - so you will be executing 75,000 training loops.
 
 ### Arguments
@@ -39,7 +41,7 @@ __Note__: To speed up training it is recommended to increase the core count to t
 
 ### How to launch?
 
-Assuming you have followed the [setup guide][setup-guide] you should have a running Dcoker container ready to execute the training.
+Assuming you have followed the [setup guide][setup-guide] you should have a running Docker container ready to execute the training.
 
 ```bash
 $ docker exec -it openai_smb /bin/bash
