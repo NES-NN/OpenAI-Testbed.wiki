@@ -41,7 +41,7 @@ docker rmi openai/smb:latest
 make
 ```
 
-This will stop the currently running container, removes the `Makefile` build reference, remove the image from your local Docker images repository and then rebuilds the entire image from scratch.
+This will stop the currently running container, remove the `Makefile` build reference, remove the image from your local Docker images repository and then rebuild the entire image from scratch.
 
 ### What has been installed into the container?
 
@@ -65,9 +65,9 @@ To allow the running of the training scripts we have also installed:
 
 These Python3 libraries form the basis of the required dependencies and code needed to run the training scripts.  The first two being the most crucial in actually providing the interface between Python and SuperMarioBros so that training can occur!
 
-Something to keep in mind is that the SuperMarioBros Gym uses the FCEUX NES emulator under the hood - this is not the most reliable system and occasionally emulator processes _can_ become detached from the core process.
+Something to keep in mind is that the SuperMarioBros Gym uses the [FCEUX NES](http://www.fceux.com/web/home.html) emulator under the hood - this setup is not the most reliable and occasionally emulator processes _can_ become detached from the core process.
 
-When this happens the container will use excessive amounts of CPU as these orphaned processes continue to run along with the new required processes.  In this case you will need to reset your environment using the above `make` command.
+When this happens the container will end up using excessive amounts of CPU as these orphaned processes continue to run along with the new required processes.  In this case you will need to reset your environment using the above `make` command.
 
 ### Where are these training scripts?
 
@@ -81,7 +81,6 @@ __All__ files that are within these folders are available within the container a
 ### Lets run a training script!
 
 For the grand finale of this guide we will run the `evolve.py` training script which is our base NEAT training implementation.  The steps to get this working are as follows:
-
 
 #### 1. Launch the container
 
