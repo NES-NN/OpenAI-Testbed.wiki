@@ -1,6 +1,13 @@
 ## Experiment 2
 
-This experiment takes the discovered stuck points from the base-line experiment and then trains a network on five consecutive points.  The idea here being that drill training on the most difficult sections of the level will help Mario solve the level faster than running from the top each time.
+Taking the stuck points discovered in Experiment 1,
+This experiment trains a population of networks using each stuck point as an episode.
+After the episode, the resulting networks are run from the start, and their fitness assessed based on that runs distance.
+
+This experiment is to assess if there is a benefit to having networks drilled on just those sections of the game that showed as difficult via the results in Experiment 1.
+
+NEAT has a function for running multiple training runs and calculating the fitness based on the aggregation of all the runs.  This is helpful in cases where randomness in the environment may result in an individual run succeeding due to "luck".  By using the session functionality to have the network assessed in each suck point, we force the network evolution to develop in a way that is beneficial in passing all areas at the same time.
+  
 
 ### Arguments
 
