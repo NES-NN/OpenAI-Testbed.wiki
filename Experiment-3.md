@@ -1,6 +1,8 @@
 ## Experiment 3
 
-TODO
+This experiment is to train multiple networks in parallel, each on a stuck point.  Then assess the fitness of those networks after they are merged together.
+
+In Experiment 1, there was a linear progress from the start of the game level to the right as networks were developed.  In this experiment each network will start specifically before an area that Experiment 1 showed was difficult to pass.  The networks end their individual training after the mean of the entire population passes that stuck point.
 
 ### Arguments
 
