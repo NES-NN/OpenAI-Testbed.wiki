@@ -9,4 +9,6 @@ stuck point they are targeted too. Only after passing the first stuck point, are
 The idea of this experiment is that Experiment 2 showed that a network learning how to pass all stuck points in parallel was too difficult for NEAT.  And Experiment 3 showed that some stuck points are harder than others.
 This experiment takes both into account and trains the networks on one stuck point at a time, moving from easiest to hardest, only after the mean of the population have learnt how to handle that challenge.
 
+Mario usually starts at position 40, in this training he starts at 530 and only after overcoming that moves on to 1320, 1600, 2204 and 2800:
+![](https://github.com/NES-NN/team-management/blob/master/testing/stuck%20points%201-1.png)
  
