@@ -4,6 +4,8 @@ This experiment is to train multiple networks in parallel, each on a stuck point
 
 In Experiment 1, there was a linear progress from the start of the game level to the right as networks were developed.  In this experiment each network will start specifically before an area that Experiment 1 showed was difficult to pass.  The networks end their individual training after the mean of the entire population passes that stuck point.
 
+Mario usually starts at position 40, in this training each network starts at either 530, 1320, 1600, 2204 or 2800:
+![](https://github.com/NES-NN/team-management/blob/master/testing/stuck%20points%201-1.png)
 ### Arguments
 
 ```bash
