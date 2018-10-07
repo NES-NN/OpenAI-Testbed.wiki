@@ -7,7 +7,9 @@ After the episode, the resulting networks are run from the start, and their fitn
 This experiment is to assess if there is a benefit to having networks drilled on just those sections of the game that showed as difficult via the results in Experiment 1.
 
 NEAT has a function for running multiple training runs and calculating the fitness based on the aggregation of all the runs.  This is helpful in cases where randomness in the environment may result in an individual run succeeding due to "luck".  By using the session functionality to have the network assessed in each suck point, we force the network evolution to develop in a way that is beneficial in passing all areas at the same time.
-  
+ 
+Mario usually starts at position 40, in this training he starts at 530, 1320, 1600, 2204 and 2800:
+
 
 ### Arguments
 
