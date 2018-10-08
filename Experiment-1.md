@@ -88,6 +88,19 @@ By default all output is stored to the `session-path` variable which defaults to
 
 ### Our results?
 
-TODO
+To ensure that we got a statistical average for our baseline experiment; we ran the experiment 5 times, in which the NEAT player attempted World 1 Level 1 375,00 times. 
+What we found was that the NEAT players progress on average increased rapidly for the first 20 generations until it reached what we are calling the first stuck point, the first set of pipes. At this point its progress, while still present, decreased drastically.
+
+![](https://raw.githubusercontent.com/NES-NN/team-management/master/testing/sp1.gif)
+
+_Stuck point 1_
+
+
+As you can see in Figure A the NEAT players progress increased consistently by 40 per 100 generations; This is quite slow, at this rate it would take about 6700 generations to complete the level. This was mainly due to a poor configuration of the NEAT parameters. Unfortunately, we missed this and would cripple our later experiments, especially experiment 4. 
+
+![](https://raw.githubusercontent.com/NES-NN/team-management/master/testing/exp1.png)
+
+_Figure A – the average of all 5 experiments over 500 generations. _
+
 
 [setup-guide]: https://github.com/NES-NN/OpenAI-Testbed/wiki/Getting-started
