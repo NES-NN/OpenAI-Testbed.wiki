@@ -64,6 +64,11 @@ By default all output is stored to the `session-path` variable which defaults to
 
 ### Our results?
 
-TODO
+We found that this experiment was quite flawed, by running a network over several difficult areas of the level, that unless a genome was good at all training points, potential genomes that were good at some areas were discarded because they didn’t perform on all areas. We originally intended that run this over 500 generations but decided to stop after 100. As you can see in Figure A the NEAT players performance decreased over the experiment. 
+
+![](https://raw.githubusercontent.com/NES-NN/team-management/master/testing/exp2.png)
+Figure A – the best genomes progress compared to the best genomes progress in experiment 1
+
+The issue is that NEAT would have had to randomly generate a genome that would have been able to perform over all types of challenges on the level. While this is theoretically possible, it reminds me of the Infinite monkey theorem. Statistically the standard NEAT configuration would always out perform this. 
 
 [setup-guide]: https://github.com/NES-NN/OpenAI-Testbed/wiki/Getting-started
