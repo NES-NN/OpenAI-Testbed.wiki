@@ -96,7 +96,7 @@ What we found was that the NEAT players progress on average increased rapidly fo
 _Stuck point 1_
 
 
-As you can see in Figure A the NEAT players progress increased consistently by 40 per 100 generations; This is quite slow, at this rate it would take about 6700 generations to complete the level. This was mainly due to a poor configuration of the NEAT parameters. Unfortunately, we missed this and would cripple our later experiments, especially experiment 4. 
+As you can see in Figure A the NEAT players progress increased consistently by 40 per 100 generations; This is quite slow, at this rate it would take about 6700 generations to complete the level. This was mainly due to a poor configuration of the NEAT parameters. Unfortunately, we missed this and would cripple our later experiments, especially experiment 3&4. 
 
 ![](https://raw.githubusercontent.com/NES-NN/team-management/master/testing/exp1.png)
 
