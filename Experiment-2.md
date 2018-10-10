@@ -69,6 +69,8 @@ We found that this experiment was quite flawed, by running a network over severa
 ![](https://raw.githubusercontent.com/NES-NN/team-management/master/testing/exp2.png)
 Figure A – the best genomes progress compared to the best genomes progress in experiment 1
 
+Data used to generate the above graph can be found [here](https://docs.google.com/spreadsheets/d/1Cic4jTSDktc8_4NovtJ7xk6p2Tjw6w1aSQGuiHegruw/edit?usp=sharing)
+
 The issue is that NEAT would have had to randomly generate a genome that would have been able to perform over all types of challenges on the level. While this is theoretically possible, it reminds me of the Infinite monkey theorem. Statistically the standard NEAT configuration would always out perform this. 
 
 [setup-guide]: https://github.com/NES-NN/OpenAI-Testbed/wiki/Getting-started
