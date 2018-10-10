@@ -68,6 +68,11 @@ By default all output is stored to the `session-path` variable which defaults to
 
 ### Our results?
 
-TODO
+In our first run of this experiment we trained a network on each stuck point until a single genome was able to pass it, this initially looked quite promising as the training process completed in hours rather than days compared to our [baseline experiment](Experiment-1). But when we tried to merge the networks together the resulting genome was sub-par, after 2 runs of the experiment both NEAT players would not move at all, or just perform a single action, such as jumping. 
+
+This led us to the thinking we needed more complex NEAT networks before trying to merge their best genome. So, we modified the training script to now consider a stuck point as finished once the mean of the population had passed the stuck point. 
+We underestimated the disk space needed to run this new version of the experiment, which lead to our training environment crashing on the second stuck point; never the less, it still gave us the data we needed to know that this experiment was a bust. It took significantly without any improvement over the baseline experiment. [Data Gathered](https://docs.google.com/spreadsheets/d/1gdOXRe-nTJXjVmOomvIstYZ1hSJjnPFEhOOB42smnTk/edit?usp=sharing)
+
+This led us to experiment 4, our thinking was the problem was that we were training new NEAT networks for each stuck point; which forced each network to learn the basics that its sibling networks had already learnt. So why not train one NEAT network on each of the stuck points one at a time.
 
 [setup-guide]: https://github.com/NES-NN/OpenAI-Testbed/wiki/Getting-started
