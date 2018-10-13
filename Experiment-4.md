@@ -11,7 +11,12 @@ This experiment takes both into account and trains the networks on one stuck poi
 
 Mario usually starts at position 40, in this training he starts at 530 and only after overcoming that moves on to 1320, 1600, 2204 and 2800:
 ![](https://github.com/NES-NN/team-management/blob/master/testing/stuck%20points%201-1.png)
- 
+
+This experiment was customised with the following settings:
+STUCK_POINT was set via the above distances
+DRILL_LENGTH = 350
+PASS_LENGTH = DRILL_LENGTH - 100
+
 ### Arguments
 
 ```bash
