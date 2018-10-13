@@ -64,7 +64,7 @@ $ python3 agent.py
 
 ### Outputs?
 
-By default all output is stored to the `session-path` variable which defaults to `./train/Experiment_3/session/`.  Within this directory you will find the following:
+By default all output is stored to the `session-path` variable which defaults to `./train/Experiment_4/session/`.  Within this directory you will find the following:
 
 * `{point}-stats.csv` - Information about each generation that is saved in a single file; can be used to model and drill into the development of your network over time
 * `avg_fitness.svg` - Diagram showing the average fitness over-time (updated after each generation); view in your browser
