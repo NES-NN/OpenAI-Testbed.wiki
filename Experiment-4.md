@@ -12,18 +12,66 @@ This experiment takes both into account and trains the networks on one stuck poi
 Mario usually starts at position 40, in this training he starts at 530 and only after overcoming that moves on to 1320, 1600, 2204 and 2800:
 ![](https://github.com/NES-NN/team-management/blob/master/testing/stuck%20points%201-1.png)
  
-
 ### Arguments
 
-TODO
+```bash
+usage: agent.py [-h] [--config-path CONFIG_PATH] [--num-cores NUM_CORES]
+                [--state-path STATE_PATH] [--session-path SESSION_PATH]
+                [--input-distance INPUT_DISTANCE]
+                [--target-distance TARGET_DISTANCE]
+
+Mario NEAT Agent Trainer
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --config-path CONFIG_PATH
+                        The path to the NEAT parameter config file to use
+  --num-cores NUM_CORES
+                        The number of cores on your computer for parallel
+                        execution
+  --state-path STATE_PATH
+                        The directory to pull and store states from
+  --session-path SESSION_PATH
+                        The directory to store output files within
+  --input-distance INPUT_DISTANCE
+                        The target distance Mario should start training from
+  --target-distance TARGET_DISTANCE
+                        The target distance Mario should achieve before
+                        closing
+```
+
+By default we use the following arguments:
+
+* `--config-path`: `/opt/train/NEAT/config-feedforward`
+* `--num-cores`: `1`
+* `--state-path`: `/opt/train/Experiment_3/states/`
+* `--session-path`: `/opt/train/Experiment_3/session/`
+* `--input-distance`: `40`
+* `--target-distance`: `1000`
+
+__Note__: To speed up training it is recommended to increase the core count to the maximum your computer can handle.
 
 ### How to launch?
 
-TODO
+Assuming you have followed the [setup guide][setup-guide] you should have a running Docker container ready to execute the training.
+
+```bash
+$ docker exec -it openai_smb /bin/bash
+$ cd /opt/train/Experiment_4/
+$ export DISPLAY=:1
+$ python3 agent.py
+```
 
 ### Outputs?
 
-TODO
+By default all output is stored to the `session-path` variable which defaults to `./train/Experiment_3/session/`.  Within this directory you will find the following:
+
+* `{point}-stats.csv` - Information about each generation that is saved in a single file; can be used to model and drill into the development of your network over time
+* `avg_fitness.svg` - Diagram showing the average fitness over-time (updated after each generation); view in your browser
+* `speciation.svg` - The size of the species per generation; view in your browser
+* `Best-X.pkl` - The best genome of each generation saved as an individual file; these can be used with the `PlayBest` utility program
+* `checkpoints/neat-checkpoint-{point}-x` - The checkpoint file; training is always resumed from the latest checkpoint available
+
 
 ### Our Results?
 
