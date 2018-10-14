@@ -100,7 +100,7 @@ As you can see in Figure A the NEAT players progress increased consistently by 4
 
 ![](https://raw.githubusercontent.com/NES-NN/team-management/master/testing/exp1.png)
 
-_Figure A – the average of all 5 experiments over 500 generations. _
+_Figure A – the average of all 5 experiments over 500 generations._
 
 All results of this experiment can be found [here](https://docs.google.com/spreadsheets/d/1olmjNamotvs-rN5xXllI33c2tzNqHICWdeZd1kliS-E/edit?usp=sharing)
 

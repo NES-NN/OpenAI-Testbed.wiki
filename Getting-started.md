@@ -2,6 +2,8 @@
 
 The testbed environment that the experiments are run within consist of several different technologies that work together to deliver a (_hopefully_) simple to use system to train with.
 
+[![OpenAI Getting Started](https://img.youtube.com/vi/MV3kqilg9Fk/0.jpg)](https://www.youtube.com/watch?v=MV3kqilg9Fk)
+
 ### How to run and manage the Docker container?
 
 The whole environment is encapsulated within a single Docker container where all the required dependencies are pre-installed and with local folders from your host system being dynamically shared into this container at runtime to provide you, the user, the ability to edit these scripts easily and to be able to capture the output of the training process back to your host system.
