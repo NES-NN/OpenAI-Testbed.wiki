@@ -31,6 +31,9 @@ The section on training networks can be found [here][training-guide].
 
 The section on utility scripts can be found [here][utils-guide].
 
+You can also view an example of a trained network playing World 1 Level 1 [here](https://www.youtube.com/watch?v=49S8OAReedc).
+[![](https://raw.githubusercontent.com/NES-NN/team-management/master/testing/49S8OAReedc.png)](https://www.youtube.com/watch?v=49S8OAReedc)
+
 [docker]: https://www.docker.com/
 [python]: https://www.python.org/
 [openai-gym]: http://gym.openai.com/
