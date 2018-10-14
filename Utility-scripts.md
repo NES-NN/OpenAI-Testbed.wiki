@@ -17,3 +17,5 @@ This forms the basis of our NEAT implementations within the `agent` and `evolve`
 ### Playback: [PlayBest.py](https://github.com/NES-NN/OpenAI-Testbed/blob/master/util/Playback/PlayBest.py)
 
 This script allows you to play Super Mario Bros with the best generated network that has been created thus far.  This is also useful for playing your network against other levels or just for visualising progress of the network thus far.
+
+You can also view an example of this script running [here](https://www.youtube.com/watch?v=49S8OAReedc).
