@@ -49,8 +49,8 @@ By default we use the following arguments:
 
 * `--config-path`: `/opt/train/NEAT/config-feedforward`
 * `--num-cores`: `1`
-* `--state-path`: `/opt/train/Experiment_3/states/`
-* `--session-path`: `/opt/train/Experiment_3/session/`
+* `--state-path`: `/opt/train/Experiment_4/states/`
+* `--session-path`: `/opt/train/Experiment_4/session/`
 * `--input-distance`: `40`
 * `--target-distance`: `1000`
 
@@ -86,4 +86,6 @@ It is difficult to directly compare the results from experiment 1 and 4 but it s
 
 The data from this experiment can be found [here](https://docs.google.com/spreadsheets/d/1hhd_SulIclO_ZER3GMKqQ2CR-NeIJru7Cf4z5m9d21U/edit?usp=sharing)
 
-We believe that with a finely tuned NEAT Network, in conjunction with the increased information density method used in this experiment, a NEAT network should be able to progress through the level even the game a lot faster than a straight forward classic NEAT approach. 
+We believe that with a finely tuned NEAT Network, in conjunction with the increased information density method used in this experiment, a NEAT network should be able to progress through the level even the game a lot faster than a straight forward classic NEAT approach.
+
+[setup-guide]: https://github.com/NES-NN/OpenAI-Testbed/wiki/Getting-started 

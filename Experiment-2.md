@@ -67,7 +67,8 @@ By default all output is stored to the `session-path` variable which defaults to
 We found that this experiment was quite flawed, by running a network over several difficult areas of the level, that unless a genome was good at all training points, potential genomes that were good at some areas were discarded because they didn’t perform on all areas. We originally intended that run this over 500 generations but decided to stop after 100. As you can see in Figure A the NEAT players performance decreased over the experiment. 
 
 ![](https://raw.githubusercontent.com/NES-NN/team-management/master/testing/exp2.png)
-Figure A – the best genomes progress compared to the best genomes progress in experiment 1
+
+_Figure A – the best genomes progress compared to the best genomes progress in experiment 1_
 
 Data used to generate the above graph can be found [here](https://docs.google.com/spreadsheets/d/1Cic4jTSDktc8_4NovtJ7xk6p2Tjw6w1aSQGuiHegruw/edit?usp=sharing)
 
